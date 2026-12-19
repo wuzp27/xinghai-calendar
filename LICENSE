@@ -1,0 +1,84 @@
+星海万年历 (Xinghai Calendar)
+=============================
+
+本项目自身的原创部分（界面重绘、可视化图表、交互逻辑、本地规则解盘、各页面数据联动等）
+采用 MIT 许可证授权：
+
+MIT License
+
+Copyright (c) 2026 星海万年历贡献者
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+附录 A：底层算法与数据 —— 寿星万年历（许剑伟）
+--------------------------------------------------------------------------------
+
+本程序的历算核心（公历/农历/回历转换、节气交节、日月五星位置、日月食等算法及数据）
+来自「寿星万年历」，设计者许剑伟（福建莆田第十中学），© 2008。
+
+原作者在其发布文件中给出的授权原文（摘录）：
+
+  「9、您可以随意使用本程序中的算法及数据，如果在你自己开发的软件中使用了
+     本程序的核心算法及数据，你可在你的软件中申明“数据或算法来源于寿星万年历”，
+     也可以不申明，但不得申明为它其它来源。
+   10、设计：许剑伟 13850262218 xunmeng04@163.com，2008年11月26日，家中。」
+
+  「邮箱 xunmeng04@163.com 许剑伟(福建莆田第十中学)保留版权 © 2008」
+
+据此，本项目在此声明：**数据或算法来源于寿星万年历**，并保留原作者的上述版权
+与授权声明。本项目未将寿星万年历的算法与数据声明为其它来源。寿星万年历作者的
+授权为自定义宽松授权（非标准 MIT/GPL），本附录即为其授权条款的完整呈现。
+
+--------------------------------------------------------------------------------
+附录 B：黄历宜忌数据 —— 6tail/lunar-javascript（MIT）
+--------------------------------------------------------------------------------
+
+本程序「黄历宜忌」使用的数据表与算法移植自 6tail/lunar-javascript：
+
+MIT License
+
+Copyright (c) 2018 6tail
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+附录 C：其它
+--------------------------------------------------------------------------------
+
+- 太极图、月相等图像素材：依据用户提供的参考图重绘/内联，仅用于本项目展示。
+- 八字起运、真太阳时、换日规则的实现参考了开源八字项目的通行算法思路，代码为
+  本项目自行实现；相关命理内容为传统文化研究与娱乐参考，不构成医疗、投资、
+  法律或人生决策建议。
