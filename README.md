@@ -1,6 +1,28 @@
 # 星海万年历
 
+[![在线体验](https://img.shields.io/badge/在线体验-GitHub%20Pages-2ea44f?style=for-the-badge)](https://wuzp27.github.io/xinghai-calendar/)
+
 一个**单文件、零依赖、可离线运行**的现代浏览器万年历应用。双击 `星海万年历.htm` 即可在 Chrome / Edge / Firefox 等浏览器中打开，无需安装、无需联网、无需构建。
+
+> **在线体验**：<https://wuzp27.github.io/xinghai-calendar/>（由 GitHub Pages 托管，内容与本地文件一致）
+
+## 截图预览
+
+| 主界面 | 年历 |
+|---|---|
+| ![主界面](screenshots/01_主界面.png) | ![年历](screenshots/02_年历.png) |
+
+| 星历 | 天象 |
+|---|---|
+| ![星历](screenshots/03_星历.png) | ![天象](screenshots/04_天象.png) |
+
+| 星象 | 运气图 |
+|---|---|
+| ![星象](screenshots/05_星象.png) | ![运气图](screenshots/06_运气图.png) |
+
+| 排八字 |
+|---|
+| ![排八字](screenshots/07_排八字.png) |
 
 它在经典的「寿星万年历」历算内核之上，用深色主题重绘了界面，并扩展出年历、星历、天象、星象、五运六气、八字排盘等多个可视化页面。
 
